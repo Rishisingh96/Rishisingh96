@@ -47,6 +47,19 @@
 **Databases & DevOps**<br/>
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker,jenkins,aws,git,postman&theme=dark" alt="Databases and DevOps" />
 
+**AI & Automation**<br/>
+<img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=for-the-badge" alt="Generative AI" />
+<img src="https://img.shields.io/badge/Agentic%20AI-DB2777?style=for-the-badge" alt="Agentic AI" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+<br/>
+<img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
+<img src="https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude AI" />
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+<br/>
+<img src="https://img.shields.io/badge/Exploring%20RAG-0EA5E9?style=for-the-badge" alt="Exploring RAG" />
+
 </div>
 
 ## 📜 Education and Certifications
