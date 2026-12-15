@@ -8,17 +8,30 @@
 
 ## 🚀 About Me
 
-- 💼 Full Stack Developer with AI, previously at **Webix Infotech** (Mar – Nov 2026)
+- 💼 Full Stack Developer with AI, delivering client and production web apps
 - ⚙️ I enjoy backend work: REST APIs, auth, Redis and rate limiting
 - 🤖 Building with Gemini API, LangChain and LangGraph
-- 🎓 MCA, SAGE University (2026)
+- 📍 Indore, India
+
+## 💼 Professional Experience
+
+**Full Stack Developer** · Webix Infotech · *Mar 2026 – Nov 2026*
+
+- 📰 Built the [Mahabharat Path ePaper](https://epaper.mahabharatpath.com) platform with Next.js and FastAPI
+- 🏦 Built 33 financial calculators and tools for the [Digi Chakshu](https://digichakshu.in) banking app
+- 📒 Developed B2B accounting software: billing, inventory, GST and reporting
+- 🔋 Owned a client Battery Business Platform end to end, from requirements to full-stack build
+
+**Trainee Software Developer** · Ypsilon IT Solutions · *Aug 2024 – Feb 2025*
+
+- ☕ Built RoomUnity, a roommate-matching app with Spring Boot, React and OAuth2 login
 
 ## 🌟 Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
 | 🎓 [**SkillBridge LMS**](https://github.com/Rishisingh96/SkillBridge-LMS) · [Live](https://skillbridgelearnbyrishi.vercel.app/) | LMS with 100+ REST APIs, payments, live chat and AI chatbot | MERN, Socket.IO, Razorpay |
-| 🛒 [**StudioNest**](https://github.com/Rishisingh96/StudioNest-Application) | E-commerce and studio services platform | TypeScript, React, Node.js, MongoDB |
+| 🛒 [**StudioNest**](https://github.com/Rishisingh96/StudioNest-Application) · [Live](https://studionest-application.vercel.app/) | Multi-service e-commerce with custom printing, photo albums and document services | TypeScript, React, Node.js, PostgreSQL, Prisma |
 | 📹 [**Smart CCTV AI**](https://github.com/Rishisingh96/Smart-CCTV-AI) *(in progress)* | Human detection and restricted-zone intrusion alerts | Python, YOLO, FastAPI, LangGraph |
 
 ## 🛠️ Tech Stack
@@ -35,6 +48,12 @@
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker,jenkins,aws,git,postman&theme=dark" alt="Databases and DevOps" />
 
 </div>
+
+## 📜 Education and Certifications
+
+- 🎓 **MCA**, SAGE University, Indore (2024 – 2026) · CGPA 7.9
+- 🎓 **BCA**, Dr. Ram Manohar Lohia Avadh University (2020 – 2023)
+- 📘 Data Structures & Algorithms with Java, Apna College (2025)
 
 ## 📊 GitHub Activity
 
